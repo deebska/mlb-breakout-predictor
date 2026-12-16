@@ -2,30 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Meanwhile, Sony&#8217;s Spider-Man: Brand New Day is poised to take out Star Wars: Force Awakens ($936.6M) as the highest grossing movie ever at the North American box office.",
-   "source": "Box Office: &#039;Practical Magic 2&#039; To Kick Off Fall With $58M-$63M Global",
-   "url": "https://deadline.com/2026/09/box-office-practical-magic-2-1237072094/",
-   "seen": "2026-10-26T00:04-04:00",
-   "id": "4cc5e5ba29"
-  },
-  {
-   "film": "The Odyssey",
-   "snippet": "Christopher Nolan&#8217;s near $1.8B grossing The Odyssey ) as well as originality (a three-hour documentary about a delusional, scandalous tech titan called You Can See Everything ), the star studded Jenna Ortega and Amy Adams starring Kla",
-   "source": "Why &#039;Klara And The Sun&#039; Failed At Box Office",
-   "url": "https://deadline.com/2026/10/klara-and-the-sun-box-office-fail-1237201321/",
-   "seen": "2026-10-27T20:51-04:00",
-   "id": "1f17c13548"
-  },
-  {
-   "film": "The Odyssey",
-   "snippet": "Latest Box Office News \u2018The Odyssey\u2019 Powers Record Q3 For Imax, Stock Jumps, CEO On Platform&#039;s &quot;Power And Potential&quot; &#039;Godzilla Minus Zero&#039; Stomping To $60M+ WW Opening, Posts Massive First Day In Japan; Will &#039;R",
-   "source": "Why &#039;Klara And The Sun&#039; Failed At Box Office",
-   "url": "https://deadline.com/2026/10/klara-and-the-sun-box-office-fail-1237201321/",
-   "seen": "2026-11-05T09:01-05:00",
-   "id": "4287259e4a"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "Latest Box Office News Makers Of Croatian-Serbian Hit \u2018The Wedding\u2019 Talk Navigating Regional Differences, Remake Interest &amp; Sequel \u2018The Odyssey\u2019 Powers Record Q3 For Imax, Stock Jumps, CEO On Platform&#039;s &quot;Power And Potential&qu",
    "source": "Why &#039;Klara And The Sun&#039; Failed At Box Office",
@@ -160,6 +136,30 @@
    "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
    "seen": "2026-12-15T20:03-05:00",
    "id": "a40d6fa080"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Doctor Doom rivaling Spider-Man: Brand New Day &#8216;s foreign start ($557M) seems more reasonable.",
+   "source": "&#039;Doomsday&#039; &amp; &#039;Dune 3&#039; $612M+ Presales Point To $1.1 Billion Combin",
+   "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+   "seen": "2026-12-15T21:03-05:00",
+   "id": "10c137ebe8"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "While NRG reportedly has a $310M U.S./Canada opening projection on Avengers: Doomsday and others believe it will upset Spider-Man: Brand New Day &#8216;s record $360M, there is some intel out there that a jaw-dropping $400M threshold could ",
+   "source": "&#039;Doomsday&#039; &amp; &#039;Dune 3&#039; $612M+ Presales Point To $1.1 Billion Combin",
+   "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+   "seen": "2026-12-15T21:03-05:00",
+   "id": "b7e53ad337"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "RELATED: Oscar Shortlists Revealed: &#x2018;The Odyssey&#x2019; Leads Field; &#x2018;Dune: Part Three,&#x2019; &#x2018;La Bola Negra&#x2019; &amp; &#x2018;Digger&#x2019; Next Previews for Dune 3 stand at $66.5M in North America and $56M ove",
+   "source": "&#039;Doomsday&#039; &amp; &#039;Dune 3&#039; $612M+ Presales Point To $1.1 Billion Combin",
+   "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+   "seen": "2026-12-15T21:03-05:00",
+   "id": "667939574b"
   }
  ]
 }
