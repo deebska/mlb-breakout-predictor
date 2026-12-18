@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "The Odyssey",
-   "snippet": "RELATED: Oscar Shortlists Revealed: &#x2018;The Odyssey&#x2019; Leads Field; &#x2018;Dune: Part Three,&#x2019; &#x2018;La Bola Negra&#x2019; &amp; &#x2018;Digger&#x2019; Next Previews for Dune 3 stand at $66.5M in North America and $56M ove",
-   "source": "&#039;Doomsday&#039; &amp; &#039;Dune 3&#039; $612M+ Presales Point To $1.1 Billion Combin",
-   "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-   "seen": "2026-12-15T21:03-05:00",
-   "id": "667939574b"
-  },
-  {
    "film": "Spider-Man: Brand New Day",
    "snippet": "While Sony/Marvel Studio&#8217;s Spider-Man: Brand New Day set the previous record high with previews this past summer with $72M, we&#8217;re told that the Marvel all-stars movie here is well ahead of that possibly as high as $75M .",
    "source": "Box Office: &#039;Doomsday&#039; Hits Record $72M+ Previews; &#039;Dune 3&#039; at $19M+",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "seen": "2026-12-18T18:02-05:00",
    "id": "fd3a2e1317"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Here&#8217;s a chart from them as to how we&#8217;re pacing: FRIDAY AM UPDATE AFTER EXCLUSIVE: Avengers: Doomsday set a preview record at the domestic box office with $75 million , putting both Disney and the Russo Brothers back on top afte",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $360M-$380M All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-18T18:17-05:00",
+   "id": "64a5c25f2b"
   }
  ]
 }
