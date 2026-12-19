@@ -3,46 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "} window.dataLayer = window.dataLayer || []; function gtag() {dataLayer.push(arguments);} gtag('js', new Date()); gtag( 'config', 'G-487Y5JM3D8', { 'send_page_view': false } ); img#wpstats{display:none} {\"@context\":\"https:\\/\\/schema.org\",\"@",
-   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
-   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-   "seen": "2026-12-19T14:03-05:00",
-   "id": "0b17debcfc"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Here&#8217;s a chart from them as to how we&#8217;re pacing: FRIDAY AM UPDATE AFTER EXCLUSIVE: Avengers: Doomsday set a preview record at the domestic box office with $75 million , putting both Disney and the Russo Brothers back on top afte",
-   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
-   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-   "seen": "2026-12-19T14:03-05:00",
-   "id": "64a5c25f2b"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Opening With $360M-$380M; \u2018Dune 3\u2019 Off To $85M Start Read the full story Home Box Office News Universal First Studio To Cross $2B At 2026 Domestic Box Office By Anthony D&#039;Alessandro Anthony D&#039;Alessandro Editorial Director/Box Offi",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-19T14:03-05:00",
-   "id": "fd3a2e1317"
-  },
-  {
-   "film": "The Odyssey",
-   "snippet": "The Odyssey ($628M) The Super Mario Bros.",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-19T14:03-05:00",
-   "id": "4037033a79"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Christopher Nolan&#x2019;s The Odyssey currently tops the 2026 chart, grossing 76 million SAR ($20.2m), followed by Michael ($11.2m), Spider-Man: Brand New Day ($5.4m), Project Hail Mary ($4m), with the country gearing up the December relea",
-   "source": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-   "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
-   "seen": "2026-12-19T14:03-05:00",
-   "id": "527a889eac"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Opening With $360M-$380M; \u2018Dune 3\u2019 Off To $85M Start Read the full story Home Box Office News &#8216;Ramayana: Rise Of A Legend&#8217; Powers Past $100M+ At Global Box Office By Anthony D&#039;Alessandro Anthony D&#039;Alessandro Editorial ",
    "source": "Box Office: &#039;Ramayana: Rise of a Legend&#039; Powers to $100M+ Global Cume",
    "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
@@ -160,6 +120,46 @@
    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
    "seen": "2026-12-19T15:02-05:00",
    "id": "657bb40193"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "What&#8217;s clear is that the Russo Brothers movie is bound to upset the previous domestic all-time opening record held by this past summer&#8217;s Sony/Marvel title Spider-Man: Brand New Day at $360M.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-19T16:02-05:00",
+   "id": "6baee4f790"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Add in last night&#8217;s record previews and we&#8217;re at $175M at the low-end for the day, which is higher than Brand New Day &#8216;s $169.8M all-time opening day.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-19T16:02-05:00",
+   "id": "b95e488f79"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "2&#8217;s $437.4M when Brand New Day bowed.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-19T16:02-05:00",
+   "id": "ca6968c23e"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-19T16:02-05:00",
+   "id": "7d21786389"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-19T16:02-05:00",
+   "id": "d762c3bc98"
   }
  ]
 }
