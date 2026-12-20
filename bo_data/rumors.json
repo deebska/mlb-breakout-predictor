@@ -3,22 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Even if it manages to open bigger, it has no shot at reaching Spidey&#8217;s $969m current domestic take.",
-   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
-   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-   "seen": "2026-12-19T18:50-05:00",
-   "id": "657bb40193"
-  },
-  {
-   "film": "The Odyssey",
-   "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-19T18:50-05:00",
-   "id": "7d21786389"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "} window.dataLayer = window.dataLayer || []; function gtag() {dataLayer.push(arguments);} gtag('js', new Date()); gtag( 'config', 'G-487Y5JM3D8', { 'send_page_view': false } ); img#wpstats{display:none} {\"@context\":\"https:\\/\\/schema.org\",\"@",
    "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "seen": "2026-12-20T01:03-05:00",
    "id": "1b145e0a04"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Add in last night&#8217;s record previews and we&#8217;re at $175M at the low-end for the day, which is higher than Brand New Day &#8216;s $169.8M all-time opening day.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-20T02:03-05:00",
+   "id": "b95e488f79"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "2&#8217;s $437.4M when Brand New Day bowed.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-20T02:03-05:00",
+   "id": "ca6968c23e"
   }
  ]
 }
