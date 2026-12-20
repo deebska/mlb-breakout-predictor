@@ -3,22 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Christopher Nolan&#x2019;s The Odyssey currently tops the 2026 chart, grossing 76 million SAR ($20.2m), followed by Michael ($11.2m), Spider-Man: Brand New Day ($5.4m), Project Hail Mary ($4m), with the country gearing up the December relea",
-   "source": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-   "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
-   "seen": "2026-12-19T19:20-05:00",
-   "id": "527a889eac"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "While Sony/Marvel Studio&#8217;s Spider-Man: Brand New Day set the previous record high with previews this past summer with $72M, we&#8217;re told that the Marvel all-stars movie here is well ahead of that possibly as high as $75M .",
-   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
-   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-   "seen": "2026-12-19T20:03-05:00",
-   "id": "bb272b94f8"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Latest Box Office News &#039;Avengers: Doomsday&#039; $533M Global Cume Already Ahead Of &#039;Force Awakens&#039; Opening; &#039;Dune 3&#039; At $92M+ WW - Box Office Update &#039;Avengers: Doomsday&#039; Besting &#039;Brand New Day&#039; ",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
    "seen": "2026-12-20T08:02-05:00",
    "id": "8a6fef091f"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "The previous champ in both instances was July&#8217;s Spider-Man: Brand New Day which had a first day/previews of $169.8M and 3-day of $360M.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-20T09:07-05:00",
+   "id": "9a888094b3"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "And here we are ten years later with Spider-Man: Brand New Day which charted the North American opening record of $360M, only to see it defeated five months later by Doomsday.",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-20T09:07-05:00",
+   "id": "9a72bb8501"
   }
  ]
 }
