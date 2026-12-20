@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "The Odyssey",
-   "snippet": "The Odyssey ($628M) The Super Mario Bros.",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-19T19:02-05:00",
-   "id": "4037033a79"
-  },
-  {
    "film": "Spider-Man: Brand New Day",
    "snippet": "Opening With $370M+ Read the full story Home Box Office News &#8216;Avengers: Doomsday&#8217; Besting &#8216;Brand New Day&#8217; With New All-Time $370M+ U.S.",
    "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
    "seen": "2026-12-20T05:03-05:00",
    "id": "64a5c25f2b"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-20T06:03-05:00",
+   "id": "d762c3bc98"
   }
  ]
 }
