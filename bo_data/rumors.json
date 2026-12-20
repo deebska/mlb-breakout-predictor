@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Here&#8217;s a chart from them as to how we&#8217;re pacing: FRIDAY AM UPDATE AFTER EXCLUSIVE: Avengers: Doomsday set a preview record at the domestic box office with $75 million , putting both Disney and the Russo Brothers back on top afte",
-   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
-   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-   "seen": "2026-12-19T19:02-05:00",
-   "id": "64a5c25f2b"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "seen": "2026-12-20T03:03-05:00",
    "id": "7d21786389"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "} window.dataLayer = window.dataLayer || []; function gtag() {dataLayer.push(arguments);} gtag('js', new Date()); gtag( 'config', 'G-487Y5JM3D8', { 'send_page_view': false } ); img#wpstats{display:none} {\"@context\":\"https:\\/\\/schema.org\",\"@",
+   "source": "Box Office: &#039;Doomsday&#039; Bound for $370M+ All-Time Opening Record",
+   "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "seen": "2026-12-20T04:02-05:00",
+   "id": "0b17debcfc"
   }
  ]
 }
