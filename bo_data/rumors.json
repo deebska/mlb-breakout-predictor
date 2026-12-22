@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-22T13:03-05:00",
-   "id": "d00afece9b"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "$47M+ Monday - Box Office News UK Cinema Chain Vue Mulls $2B Sale After 2026 Box Office Bounce Biggest Domestic Preview Day of All-Time at $75M &#8211; Besting Spider-Man: Brand New Day &#8216;s $72M.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
    "seen": "2026-12-22T17:03-05:00",
    "id": "527a889eac"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Box office records Domestic Biggest U.S./Canada Opening of All-Time at $365M , which is currently ahead of Sony/Marvel Studios&#8217; Spider-Man: Brand New Day ($360M).",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-22T17:58-05:00",
+   "id": "0e73bbe6cd"
   }
  ]
 }
