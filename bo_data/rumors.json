@@ -2,22 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "The Odyssey",
-   "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-22T09:03-05:00",
-   "id": "d762c3bc98"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Christopher Nolan&#x2019;s The Odyssey currently tops the 2026 chart, grossing 76 million SAR ($20.2m), followed by Michael ($11.2m), Spider-Man: Brand New Day ($5.4m), Project Hail Mary ($4m), with the country gearing up the December relea",
-   "source": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-   "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
-   "seen": "2026-12-22T09:03-05:00",
-   "id": "527a889eac"
-  },
-  {
    "film": "Spider-Man: Brand New Day",
    "snippet": "Latest Box Office News &#039;Doomsday&#039; Ties With &#039;Brand New Day&#039; As 2nd Fastest To Cross $1B WW; Posts Record U.S.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "seen": "2026-12-22T16:18-05:00",
    "id": "091841bbb8"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "2 when Spider-Man: Brand New Day led all titles to $437.4M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-22T16:52-05:00",
+   "id": "352c6303b3"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-22T16:52-05:00",
+   "id": "7d21786389"
   }
  ]
 }
