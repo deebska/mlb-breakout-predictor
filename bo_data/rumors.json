@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-22T08:03-05:00",
-   "id": "4f28357710"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Biggest Domestic Opening Weekend for Avengers Franchise Biggest December Opening of All-Time &#8211; ahead of Spider-Man: No Way Home &#8216;s $260.1M opening back in 2021.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-22T12:21-05:00",
    "id": "0e73bbe6cd"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-22T13:03-05:00",
+   "id": "d00afece9b"
   }
  ]
 }
