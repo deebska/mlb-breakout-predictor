@@ -2,22 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-23T12:03-05:00",
-   "id": "d00afece9b"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-23T12:03-05:00",
-   "id": "4f28357710"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-23T14:54-05:00",
    "id": "352c6303b3"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Box Office Crosses $10B For The First Time Since 2019 Broadway Jumps 10% With Holiday Visitors, Grossing $50M; &#039;Hamilton&#039; Nears $4M &#039;Doomsday&#039; Ties With &#039;Brand New Day&#039; As 2nd Fastest To Cross $1B WW; Posts Rec",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-23T15:03-05:00",
+   "id": "181931e3b6"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Law Summit Reality TV Summit Visual Effects + Screen Festivals North America Telluride Toronto Sundance SXSW Tribeca Europe Venice Zurich Cannes Berlin/EFM Middle East Red Sea Asia Tokyo NBC100 News Alerts Menu deadline-logo-svg Deadline Re",
+   "source": "Box Office: &#039;Ramayana: Rise of a Legend&#039; Powers to $100M+ Global Cume",
+   "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
+   "seen": "2026-12-23T15:03-05:00",
+   "id": "c7713de247"
   }
  ]
 }
