@@ -3,22 +3,6 @@
  "items": [
   {
    "film": "The Odyssey",
-   "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-23T12:03-05:00",
-   "id": "7d21786389"
-  },
-  {
-   "film": "The Odyssey",
-   "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-23T12:03-05:00",
-   "id": "d762c3bc98"
-  },
-  {
-   "film": "The Odyssey",
    "snippet": "The Odyssey ($628M) The Super Mario Bros.",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
    "seen": "2026-12-23T15:03-05:00",
    "id": "c7713de247"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-23T15:32-05:00",
+   "id": "d00afece9b"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-23T15:32-05:00",
+   "id": "4f28357710"
   }
  ]
 }
