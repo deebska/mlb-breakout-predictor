@@ -3,22 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Previous highest valued promo campaign was held by Spider-Man: Brand New Day at $309M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-22T15:46-05:00",
-   "id": "61ef464203"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest global opening for ScreenX and 4DX formats combined at $33M , ahead of Spider-Man: Brand New Day &#8216;s $31.7M WW International Biggest Foreign Presales at $250M &#8212; as of Tuesday, Dec.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-22T15:46-05:00",
-   "id": "f41e3f1a90"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Law Summit Reality TV Summit Visual Effects + Screen Festivals North America Telluride Toronto Sundance SXSW Tribeca Europe Venice Zurich Cannes Berlin/EFM Middle East Red Sea Asia Tokyo NBC100 News Alerts Menu deadline-logo-svg Deadline Re",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-22T19:03-05:00",
    "id": "2251c675a1"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Biggest Dolby Cinema opening weekend domestically at $13M &#8212; besting Brand New Day &#8216;s $11M for the PLF exhibitor.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-22T20:02-05:00",
+   "id": "99aa27348e"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Worldwide Marvel Studios Owns The Top 5 Global Opening Weekends of All-Time with Avengers: Endgame ($1.22B) , Avengers: Doomsday ($975M) , Spider-Man: Brand New Day ($932M) , Avengers: Infinity War ($640.5M) and Spider-Man: No Way Home ($60",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-22T20:02-05:00",
+   "id": "9eccb43fb1"
   }
  ]
 }
