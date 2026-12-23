@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Opening Record Against &#8216;Brand New Day&#8217;; &#8216;Dune 3&#8217; Still $78M &#8211; Monday Update Got A Tip?",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-23T13:03-05:00",
-   "id": "3cd28afe43"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Box Office Crosses $10B For The First Time Since 2019 Tom Cruise&#8217;s &#8216;Digger&#8217; Finally Arriving In Homes Before End Of 2026 &#8216;Doomsday&#8217; Ties With &#8216;Brand New Day&#8217; As 2nd Fastest To Cross $1B WW; Posts Re",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-23T16:53-05:00",
    "id": "d511881086"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Record Breaking Weekend for AMC Theaters &#8212; details forthcoming Biggest Domestic Opening Weekend for ScreenX and 4DX screen formats at $12.5M &#8211; ahead of Brand New Day &#8216;s $12.1M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-23T17:03-05:00",
+   "id": "2251c675a1"
   }
  ]
 }
