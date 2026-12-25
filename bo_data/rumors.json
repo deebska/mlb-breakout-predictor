@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Dolby Cinema opening weekend domestically at $13M &#8212; besting Brand New Day &#8216;s $11M for the PLF exhibitor.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-23T14:03-05:00",
-   "id": "99aa27348e"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Worldwide Marvel Studios Owns The Top 5 Global Opening Weekends of All-Time with Avengers: Endgame ($1.22B) , Avengers: Doomsday ($975M) , Spider-Man: Brand New Day ($932M) , Avengers: Infinity War ($640.5M) and Spider-Man: No Way Home ($60",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
    "seen": "2026-12-25T14:43-05:00",
    "id": "527a889eac"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Box office records Domestic Biggest U.S./Canada Opening of All-Time at $365M , which is currently ahead of Sony/Marvel Studios&#8217; Spider-Man: Brand New Day ($360M).",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-25T15:03-05:00",
+   "id": "0e73bbe6cd"
   }
  ]
 }
