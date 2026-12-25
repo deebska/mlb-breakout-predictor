@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "2 when Spider-Man: Brand New Day led all titles to $437.4M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-23T14:54-05:00",
-   "id": "352c6303b3"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Box Office Crosses $10B For The First Time Since 2019 Broadway Jumps 10% With Holiday Visitors, Grossing $50M; &#039;Hamilton&#039; Nears $4M &#039;Doomsday&#039; Ties With &#039;Brand New Day&#039; As 2nd Fastest To Cross $1B WW; Posts Rec",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-25T17:45-05:00",
    "id": "ac8c637863"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "(The 40 total includes all films from 20th Century as well as Spider-Man films from Marvel Studios that have hit the billion mark) Overall industry records Biggest Domestic Weekend for All Films at $462.2M &#8211; jointly driven along with ",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-25T18:03-05:00",
+   "id": "f66701de91"
   }
  ]
 }
