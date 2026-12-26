@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "The Odyssey",
-   "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
-   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
-   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-   "seen": "2026-12-23T16:02-05:00",
-   "id": "d762c3bc98"
-  },
-  {
-   "film": "The Odyssey",
    "snippet": "The Odyssey ($628M) The Super Mario Bros.",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-26T01:03-05:00",
    "id": "4f28357710"
+  },
+  {
+   "film": "The Odyssey",
+   "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
+   "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
+   "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+   "seen": "2026-12-26T02:03-05:00",
+   "id": "7d21786389"
   }
  ]
 }
