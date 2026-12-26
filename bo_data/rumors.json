@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-23T15:32-05:00",
-   "id": "4f28357710"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-25T23:03-05:00",
    "id": "c7713de247"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-26T00:03-05:00",
+   "id": "d00afece9b"
   }
  ]
 }
