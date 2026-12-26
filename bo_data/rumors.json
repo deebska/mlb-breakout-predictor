@@ -2,22 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "15), ahead of Spider-Man: Brand New Day &#x2018;s $130M-$150M this year and the Russo Brothers&#x2019; Avengers: Endgame &#x2018;s $150M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-26T00:03-05:00",
-   "id": "d00afece9b"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-26T01:03-05:00",
-   "id": "4f28357710"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "window.pmc.harmony?.switchToHarmonyPlayer(); } Other notable achievements for Universal YTD include the studio delivering more $1B-plus grossing movies this year than any other studio, with Nintendo and Illumination&#8217;s The Super Mario ",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +144,22 @@
    "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
    "seen": "2026-12-26T14:03-05:00",
    "id": "25a091e9c6"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "After $24M+ 2nd Best Christmas Eve; &#039;Jumanji&#039; Leads Previews News Kevin Feige Reveals &#039;Avengers: Secret Wars&#039; Is &quot;The End Of Our Multiverse Saga&quot; Biggest Domestic Preview Day of All-Time at $75M &#8211; Besting",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-26T14:21-05:00",
+   "id": "53528a9902"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "2 when Spider-Man: Brand New Day led all titles to $437.4M.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-26T14:21-05:00",
+   "id": "352c6303b3"
   }
  ]
 }
