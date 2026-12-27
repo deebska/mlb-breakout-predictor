@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Latest Box Office News &#039;Doomsday&#039; At $120M+ Leading Near-Record Holiday Frame; &#039;Jumanji&#039; Posts Record $25M+ Christmas Day Bow - Saturday AM Box Office &#039;Doomsday&#039; Ties With &#039;Brand New Day&#039; As Fastest T",
-   "source": "Box Office: &#039;Ramayana: Rise of a Legend&#039; Powers to $100M+ Global Cume",
-   "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
-   "seen": "2026-12-27T02:03-05:00",
-   "id": "25a091e9c6"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-27T08:03-05:00",
    "id": "f66701de91"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Tip Us Home Box Office News &#8216;Ramayana: Rise Of A Legend&#8217; Powers Past $100M+ At Global Box Office By Anthony D&#039;Alessandro Anthony D&#039;Alessandro Editorial Director/Box Office Editor @AwardsTony More Stories By Anthony &#8",
+   "source": "Box Office: &#039;Ramayana: Rise of a Legend&#039; Powers to $100M+ Global Cume",
+   "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
+   "seen": "2026-12-27T09:09-05:00",
+   "id": "017d716858"
   }
  ]
 }
