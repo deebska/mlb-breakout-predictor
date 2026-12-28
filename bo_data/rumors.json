@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Biggest Opening Day (+ previews) of All-Time at $180M &#8211; Ahead of Spider-Man: Brand New Day &#8216;s $169.8M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-27T14:03-05:00",
-   "id": "4f28357710"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "Biggest Domestic Opening Weekend for Avengers Franchise Biggest December Opening of All-Time &#8211; ahead of Spider-Man: No Way Home &#8216;s $260.1M opening back in 2021.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-27T18:26-05:00",
    "id": "ac8c637863"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "(The 40 total includes all films from 20th Century as well as Spider-Man films from Marvel Studios that have hit the billion mark) Overall industry records Biggest Domestic Weekend for All Films at $462.2M &#8211; jointly driven along with ",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-27T19:03-05:00",
+   "id": "f66701de91"
   }
  ]
 }
