@@ -1,7 +1,7 @@
 season,week,game,spread_home,home_lgt,away_lgt,home_stdc,away_stdc,home_move,away_move,total,pick,gameday,status
 2026,17,BAL @ CIN,-8.5,-1,1,-1,1,0,0,-4,BAL,2026-12-31,PREVIEW
 2026,17,WAS @ JAX,-6.5,-1,-1,-1,-1,1,0,1,PASS,2027-01-02,PREVIEW
-2026,17,KC @ LAC,7.0,-1,-1,1,-1,0,0,2,PASS,2027-01-02,PREVIEW
+2026,17,KC @ LAC,6.5,-1,-1,1,-1,0,1,1,PASS,2027-01-02,PREVIEW
 2026,17,NO @ ATL,3.0,1,-1,1,1,0,0,2,PASS,2027-01-03,PREVIEW
 2026,17,SEA @ CAR,3.0,-1,-1,-1,-1,0,0,0,PASS,2027-01-03,PREVIEW
 2026,17,IND @ CLE,-4.5,-1,1,-1,1,0,0,-4,IND,2027-01-03,PREVIEW
