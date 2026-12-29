@@ -3,14 +3,6 @@
  "items": [
   {
    "film": "Spider-Man: Brand New Day",
-   "snippet": "Latest Box Office News &#039;Doomsday&#039; At $120M+ Leading Near-Record Holiday Frame; &#039;Jumanji&#039; Posts Record $25M+ Christmas Day Bow - Saturday AM Box Office &#039;Doomsday&#039; Ties With &#039;Brand New Day&#039; As Fastest T",
-   "source": "Box Office: &#039;Ramayana: Rise of a Legend&#039; Powers to $100M+ Global Cume",
-   "url": "https://deadline.com/2026/11/box-office-ramayana-rise-of-a-legend-1237222031/",
-   "seen": "2026-12-27T14:31-05:00",
-   "id": "25a091e9c6"
-  },
-  {
-   "film": "Spider-Man: Brand New Day",
    "snippet": "After $24M+ 2nd Best Christmas Eve; &#039;Jumanji&#039; Leads Previews Biggest Domestic Preview Day of All-Time at $75M &#8211; Besting Spider-Man: Brand New Day &#8216;s $72M.",
    "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
    "seen": "2026-12-27T22:03-05:00",
    "id": "7d21786389"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Law Summit Reality TV Summit Visual Effects + Screen Festivals North America Telluride Toronto Sundance SXSW Tribeca Europe Venice Zurich Cannes Berlin/EFM Middle East Red Sea Asia Tokyo News Alerts Menu deadline-logo-svg Deadline Read Next",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-29T17:03-05:00",
+   "id": "c7713de247"
   }
  ]
 }
