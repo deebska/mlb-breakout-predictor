@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "After $24M+ 2nd Best Christmas Eve; &#039;Jumanji&#039; Leads Previews Biggest Domestic Preview Day of All-Time at $75M &#8211; Besting Spider-Man: Brand New Day &#8216;s $72M.",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-27T15:03-05:00",
-   "id": "5d69d9d323"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-29T17:03-05:00",
    "id": "c7713de247"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "In Just A Few Days 3 &#039;Doomsday&#039; Has Robust Second Monday Of $21M+, Ahead Of &#039;Spider-Man: Brand New Day&#039; - Box Office 4 &#039;Coyote Vs.",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-29T23:03-05:00",
+   "id": "3864f5e933"
   }
  ]
 }
