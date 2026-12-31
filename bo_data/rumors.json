@@ -2,14 +2,6 @@
  "as_of_maxdate": "2026-10-25",
  "items": [
   {
-   "film": "Spider-Man: Brand New Day",
-   "snippet": "In Just A Few Days 2 \u2018Spider-Man: Brand New Day\u2019: Read The Screenplay That Finds Tom Holland\u2019s Peter Parker In A World That Has Forgotten Him 3 &#039;Doomsday&#039; Has Robust Second Monday Of $21M+, Ahead Of &#039;Spider-Man: Brand New Day",
-   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
-   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
-   "seen": "2026-12-30T10:03-05:00",
-   "id": "ba7ddcab72"
-  },
-  {
    "film": "The Odyssey",
    "snippet": "The Odyssey ($123.5M) The Super Mario Bros.",
    "source": "Box Office: Universal Becomes First Studio to Cross $2B in U.S. 2026",
@@ -160,6 +152,14 @@
    "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
    "seen": "2026-12-30T16:09-05:00",
    "id": "352c6303b3"
+  },
+  {
+   "film": "Spider-Man: Brand New Day",
+   "snippet": "Law Summit Reality TV Summit Visual Effects + Screen Festivals North America Telluride Toronto Sundance SXSW Tribeca Europe Venice Zurich Cannes Berlin/EFM Middle East Red Sea Asia Tokyo News Alerts Menu deadline-logo-svg Deadline Read Next",
+   "source": "&#039;Avengers: Doomsday&#039;: All The Box Office Records Broken",
+   "url": "https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/",
+   "seen": "2026-12-30T20:03-05:00",
+   "id": "c7713de247"
   }
  ]
 }
